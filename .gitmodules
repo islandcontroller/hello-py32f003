@@ -1,0 +1,3 @@
+[submodule "Controller/PY32F0xx"]
+	path = Controller/PY32F0xx
+	url = https://github.com/islandcontroller/mculib-controller-py32f0xx.git

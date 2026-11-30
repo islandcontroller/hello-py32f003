@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "cortex-debug",
+      
+      "name": "Debug (JLink)",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "executable": "./build/hello-py32f003.elf",
+      
+      /* Debug Probe */
+      "servertype": "jlink",
+      "interface": "swd",
+      "device": "PY32F003xx6",
+      "runToEntryPoint": "main",
+
+      /* Peripherals viewer */
+      "svdPath": "${workspaceFolder}/Controller/PY32F0xx/Tools/PY32F003xx.svd",
+      "deviceName": "PY32F003xx",
+      "processorName": "cm0-plus",
+
+      /* Memory viewer */
+      "liveWatch": {
+        "enabled": true,
+        "samplesPerSecond": 4
+      }
+    }
+  ]
+}
